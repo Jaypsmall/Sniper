@@ -1,4 +1,4 @@
-# 🎯 Sniper  ![Android](https://img.shields.io/badge/Android-181717?style=flat&logo=android&logoColor=green) ![Kotlin](https://img.shields.io/badge/kotlin-181717?style=flat&logo=kotlin&logoColor=C81AEE) 
+# 🎯 Sniper  ![Android](https://img.shields.io/badge/Android-181717?style=flat&logo=android&logoColor=green) ![Kotlin](https://img.shields.io/badge/kotlin-181717?style=flat&logo=kotlin&logoColor=C81AEE) <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin"><a href="https://flutter.dev" target="_blank" ><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" />
 
 **Sniper** es una herramienta de precisión ultra-rápida diseñada para capturar colores del mundo real al instante utilizando la cámara de tu dispositivo. Es el accesorio premium definitivo diseñado para integrarse de forma nativa con el ecosistema de **HexColor PRO**.
 
@@ -8,9 +8,7 @@
 
 <a href="https://github.com/Jaypsmall/Sniper/releases/download/android-app/Sniper_v1.0.1.apk">
   <img src="https://img.shields.io/badge/DOWNLOAD_SNIPER_v1.0.1_APK-181717?style=flat&logo=android&logoColor=green" alt="Download Android Release">
-</a> <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />
-
-
+</a>
 
 ---
 
